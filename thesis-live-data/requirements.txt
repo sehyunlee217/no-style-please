@@ -1,5 +1,0 @@
-# Use the existing Uni2TS environment for PyTorch and model dependencies.
-hydra-core>=1.3,<1.4
-numpy>=1.24,<2
-pandas>=2.1,<3
-matplotlib>=3.7

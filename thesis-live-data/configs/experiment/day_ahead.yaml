@@ -1,9 +1,0 @@
-name: day_ahead
-context_days: 14
-forecast_days: 1
-issue_every_days: 1
-test_start: "2025-09-15"
-test_end: ${data.end}
-seasonality_days: 1
-max_origins: null # use 1 for a smoke test; outputs are marked partial
-plot: true

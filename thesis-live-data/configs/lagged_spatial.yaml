@@ -1,9 +1,0 @@
-defaults:
-  - spatial_experiment
-  - _self_
-spatial_training:
-  cache_root: ${paths.root}/outputs/spatial_adapter_20261105
-  variants: [nonspatial, geographic, geographic_lagged, shuffled, shuffled_lagged]
-hydra:
-  run:
-    dir: ${paths.root}/outputs/lagged_spatial/${now:%Y-%m-%d_%H-%M-%S-%f}

@@ -1,8 +1,0 @@
-defaults:
-  - toto
-  - _self_
-
-learning_rates: [0.00005]
-steps: 1500
-validate_every: 150
-log_every: 100

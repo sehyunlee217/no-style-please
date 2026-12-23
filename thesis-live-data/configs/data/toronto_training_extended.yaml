@@ -1,7 +1,0 @@
-defaults:
-  - toronto_training
-  - _self_
-
-start: "2025-03-18"
-# Fixed stations must have observations before September validation.
-selection_days: 167

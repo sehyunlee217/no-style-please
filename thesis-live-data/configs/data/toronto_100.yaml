@@ -1,8 +1,0 @@
-defaults:
-  - toronto_holdout
-  - _self_
-
-station_ids: null
-station_count: 100
-# Separate cache: preserve the existing ten-station panel.
-panel: ${paths.root}/storage/processed/${data.start}_${data.end}_${data.frequency}_100stations/panel.npz
