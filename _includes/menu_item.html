@@ -1,7 +1,10 @@
 <ul>
   {%-for item in include.collection-%}
-    <li>
-    {%- if item.url -%}
+    <li{% if item.citation %} class="citation"{% endif %}>
+    {%- if item.citation -%}
+      <a href="{{ item.url }}"><strong>{{ item.title }}</strong></a>.<br>
+      {{ item.citation }}
+    {%- elsif item.url -%}
       <a href="{{ item.url }}">{{ item.title }}</a>
     {%- else -%}
       {{ item.title }}
