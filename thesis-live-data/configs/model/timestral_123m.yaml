@@ -1,0 +1,7 @@
+defaults:
+  - timestral
+  - _self_
+
+label: Timestral-123M
+repo: mistralai/Timestral-123M
+revision: 5a147287addda85f6acd8da3fb8858fe9af7e8f7

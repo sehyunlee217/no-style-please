@@ -1,0 +1,17 @@
+defaults:
+  - config
+  - override data: toronto_100
+  - _self_
+
+spatial:
+  metadata: ${paths.root}/storage/metadata/station_information_2026-11-05.json
+  source: https://tor.publicbikesystem.net/ube/gbfs/v1/en/station_information
+  resolution: 8
+  parents: [7, 6]
+  rings: 1
+  # Explicit exploratory override required when some station coordinates are absent.
+  allow_missing: false
+
+hydra:
+  run:
+    dir: ${paths.root}/outputs/h3_graph/${now:%Y-%m-%d_%H-%M-%S-%f}

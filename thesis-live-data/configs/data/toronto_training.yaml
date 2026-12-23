@@ -1,0 +1,10 @@
+defaults:
+  - toronto
+  - _self_
+
+start: "2025-06-17"
+end: "2025-09-15" # excludes every benchmark test target
+station_ids: ["7000", "7001", "7002", "7003", "7005", "7007", "7008", "7009", "7010", "7012"]
+
+# Fixed cohort: require observations somewhere before validation, not only in June.
+selection_days: 76

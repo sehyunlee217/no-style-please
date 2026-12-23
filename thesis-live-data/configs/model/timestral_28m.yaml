@@ -1,0 +1,7 @@
+defaults:
+  - timestral
+  - _self_
+
+label: Timestral-28M
+repo: mistralai/Timestral-28M
+revision: 49b26409ac87b5935539a5d8ffe7f397b720db47

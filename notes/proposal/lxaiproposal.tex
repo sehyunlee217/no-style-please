@@ -1,0 +1,132 @@
+  
+  \documentclass{lxaiproposal}
+  
+  
+%   \usepackage[english,french]{babel}   % "babel.sty" + "french.sty"
+   \usepackage[english]{babel}   % "babel.sty" + "french.sty"
+   
+% \usepackage[english,francais]{babel} % "babel.sty"
+% \usepackage{french}                  % "french.sty"
+  \usepackage{times}			% ajout times le 30 mai 2003
+ 
+\usepackage{epsfig}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+ \usepackage{booktabs}
+ \usepackage{multirow}
+\usepackage{pifont}
+\usepackage{caption}
+\usepackage{subcaption}
+
+
+
+\usepackage{array}
+\usepackage{color}
+\usepackage{colortbl}
+
+\usepackage{pifont}
+\usepackage{amssymb}
+\usepackage{latexsym}
+
+\usepackage{booktabs}
+
+%% --------------------------------------------------------------
+%% FONTS CODING ?
+% \usepackage[OT1]{fontenc} % Old fonts
+% \usepackage[T1]{fontenc}  % New fonts (preferred)
+%% ==============================================================
+
+\title{MIE Undergraduate Research Thesis Proposal (MIE498Y)}
+
+\author{\coord{Seunghyun (Joe)}{Lee}{1} \\
+       % \coord{CO-PI FirstNAME}{CO-PI FamilyNAME}{2}
+      }
+
+\address{\affil{1}{University of Toronto}
+         % \affil{2}{Affiliation 2, Address}
+         }
+
+%% If all authors have the same address %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                                                             %
+%   \auteur{\coord{Michel}{Dupont}{},                                         %
+%           \coord{Marcel}{Dupond}{},                                         %
+%           \coord{Michelle}{Durand}{},                                       %
+%           \coord{Marcelle}{Durand}{}}                                       %
+%                                                                             %
+%   \adress{\affil{}{Laboratoire Traitement des Signaux et des Images \\      %
+%     1 rue de la Science, BP 00000, 99999 Nouvelleville Cedex 00, France}}   %
+%                                                                             %
+%                                                                             %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\email{sehyun.lee@mail.utoronto.ca}
+
+\englishabstract{
+This undergraduate thesis will investigate Representation learning for irregularly sampled time series, with an emphasis on how temporal structure should be encoded under irregular sampling.
+\begin{document}
+\raggedbottom
+\maketitle
+
+\section{Background and Motivation}
+% - background on the problems of ITS [20] \\
+
+% Irregular multivariate time series (IMTS) arise in many real-world applications, including healthcare, finance, and demand forecasting \cite{gru_d_clinical,fts_diffusion,supply_chain}. Unlike regular multivariate time series, IMTS are observed at uneven intervals and often exhibit asynchronous sampling across channels, making forecasting, imputation, and representation learning more challenging.
+
+% One common approach is to regularize irregular observations onto fixed temporal grids through interpolation, imputation, or patch-based representations \cite{chen2024difflight,zhang2022improving,zhangirregular2024,luo2025hipatch}. While this enables the use of standard forecasting models, it may induce information loss, introduce noise, and require additional preprocessing. 
+
+% Another line of work avoids this regularization by modeling IMTS directly from irregular observations using continuous-time models such as Neural ODEs, Neural CDEs, and Neural SDEs \cite{chen2018neuralode,rubanova2019latentode,debrouwer2019gruodebayes,kidger2020neuralcde,li2020scalable,kidger2021sde1}.
+
+% Implicit Neural Representations (INRs) represent signals as continuous functions parameterized by neural networks, mapping coordinates in the signal domain to their corresponding values. For an individual IMTS instance, this can be formulated as \(\Phi_{\theta}: (t,m) \mapsto x_m(t)\), where \(t\) denotes time and \(m\) denotes the channel. This allows each channel to be queried at arbitrary timestamps rather than stored on a fixed discrete grid \cite{sirens}. Although INRs have been widely successful in 3D scene representations \cite{nerf,yariv2020multiview,3dgs}, their use for IMTS forecasting and imputation remains comparatively underexplored.
+
+% This thesis will investigate style time-indexed INR models can be adapted to IMTS, examining whether continuous coordinate-based representations can support forecasting and imputation under irregular sampling, asynchronous channels, missingness, and real-world nonstationarity.
+
+\section{Related Work}
+\vspace*{-3mm}
+
+% less emphasis on INR but more on representation learning. \\
+% - common approach of multi-scale learning \\
+% - continuous time models \\
+% - graph neural networks \\
+% - INRs 
+
+% Recent INR-based time series methods include DeepTime \cite{deeptime}, which learns a continuous time-indexed INR basis and fits each forecasting window through a differentiable ridge-regression step. DeepRRTime \cite{sastry2025deeprrtime} improves DeepTime by regularizing the learned basis functions to be less correlated and better scaled, leading to more robust forecasting. iHyperTime \cite{Fons2024iHyperTimeIT} instead uses a hypernetwork to generate a task-specific INR for each time series. While these methods demonstrate the promise of INR-based time-index models, their extension to IMTS forecasting and imputation remains underexplored.
+
+\section{Description of Activities and Timeline}
+% - deadlines and deliverables required by the MIE office \\
+% - potential conference / journal options for later in second semester \\
+% - actual activities, goals on how detailed and implementation
+
+
+\vspace*{-3mm}
+
+% The thesis will begin with a literature review and technical study of IMTS foundations, Neural Differential Equations \cite{kidger2022neural}, INRs, and recent time series foundation models. This stage will establish the necessary background, identify evaluation datasets and metrics, and narrow the scope of the thesis. Building on this foundation, an INR-based methodology with reproducible code will be developed and evaluated using the datasets and metrics from the literature. The final analysis will assess the strengths, limitations, and practical applicability of INR-based representations for IMTS.
+
+\section{Datasets}
+\vspace*{-3mm}
+
+% - type of public datasets commonly used for training / benchmarking 
+
+\section{Compute}
+\vspace*{-3mm}
+
+This might be more of a question for Prof.Lee on how he wants to run it
+
+\section{Industry Collaboration with BMO AI}
+
+\noindent
+\textbf{Bo Zhao} \\
+Lead Applied AI Researcher, BMO AI \\
+\texttt{bo1.zhao@bmo.com} \\
+
+Bo and his team at BMO AI have expressed interest in providing industry guidance for this undergraduate thesis, with Bo serving as the primary contact.
+Once the thesis begins, other team members may provide additional support. The proposed research aligns with BMO AI's work on foundation models for irregular transactional data, 
+and regular meetings with the team will help ensure that the research addresses practical challenges encountered in real-world applications. This collaboration will provide mentorship and, if feasible, may include access to anonymized or synthetic data from BMO AI.
+
+\bibliographystyle{ieee_fullname}
+\bibliography{references}
+
+%\begin{thebibliography}{99}
+%\end{thebibliography}
+
+\end{document}

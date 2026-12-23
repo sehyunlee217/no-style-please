@@ -1,0 +1,7 @@
+defaults:
+  - toto
+  - _self_
+
+label: Toto-2.0-313M
+repo: Datadog/Toto-2.0-313m
+revision: a7bab288f5e95f8606f8306f86659357e1c001ef

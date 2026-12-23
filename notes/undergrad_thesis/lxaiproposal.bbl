@@ -1,0 +1,93 @@
+\begin{thebibliography}{10}\itemsep=-1pt
+
+\bibitem{gru_d_clinical}
+Zhengping Che, Sanjay Purushotham, Kyunghyun Cho, David Sontag, and Yan Liu.
+\newblock Recurrent neural networks for multivariate time series with missing values.
+\newblock In {\em International Conference on Learning Representations}, 2018.
+
+\bibitem{debrouwer2019gruodebayes}
+Edward De~Brouwer, Jaak Simm, Adam Arany, and Yves Moreau.
+\newblock {GRU-ODE-Bayes}: Continuous modeling of sporadically-observed time series.
+\newblock In {\em Advances in Neural Information Processing Systems}, volume~32, 2019.
+
+\bibitem{Fons2024iHyperTimeIT}
+Elizabeth Fons, Alejandro Sztrajman, Yousef El-Laham, Andrea Coletta, Alexandros Iosifidis, and Svitlana Vyetrenko.
+\newblock ihypertime: Interpretable time series generation with implicit neural representations.
+\newblock {\em Trans. Mach. Learn. Res.}, 2024, 2024.
+
+\bibitem{fts_diffusion}
+Hongbin Huang, Minghua Chen, and Xiao Qiao.
+\newblock Generative learning for financial time series with irregular and scale-invariant patterns.
+\newblock In {\em The Twelfth International Conference on Learning Representations}, 2024.
+
+\bibitem{kidger2020neuralcde}
+Patrick Kidger, James Morrill, James Foster, and Terry Lyons.
+\newblock Neural controlled differential equations for irregular time series.
+\newblock In {\em Advances in Neural Information Processing Systems}, volume~33, 2020.
+
+\bibitem{li2025mira}
+Hao Li, Bowen Deng, Chang Xu, Zhiyuan Feng, Viktor Schlegel, Yu-Hao Huang, Yizheng Sun, Jingyuan Sun, Kailai Yang, Yiyao Yu, et~al.
+\newblock Mira: Medical time series foundation model for real-world health data.
+\newblock {\em arXiv preprint arXiv:2506.07584}, 2025.
+
+\bibitem{li2020irregular_missing}
+Steven Cheng-Xian Li and Benjamin Marlin.
+\newblock Learning from irregularly-sampled time series: A missing data perspective.
+\newblock In {\em Proceedings of the 37th International Conference on Machine Learning}, volume 119 of {\em Proceedings of Machine Learning Research}, pages 5937--5946. PMLR, 2020.
+
+\bibitem{luo2025hipatch}
+Yicheng Luo, Bowen Zhang, Zhen Liu, and Qianli Ma.
+\newblock Hi-patch: Hierarchical patch {GNN} for irregular multivariate time series.
+\newblock In {\em Forty-second International Conference on Machine Learning}, 2025.
+
+\bibitem{nerf}
+Ben Mildenhall, Pratul~P. Srinivasan, Matthew Tancik, Jonathan~T. Barron, Ravi Ramamoorthi, and Ren Ng.
+\newblock Nerf: Representing scenes as neural radiance fields for view synthesis.
+\newblock In {\em Proceedings of the European Conference on Computer Vision (ECCV)}, 2020.
+
+\bibitem{supply_chain}
+Paul~W. Murray, Bruno Agard, and Marco~A. Barajas.
+\newblock Asact - data preparation for forecasting: A method to substitute transaction data for unavailable product consumption data.
+\newblock {\em International Journal of Production Economics}, 203:264--275, 2018.
+
+\bibitem{rubanova2019latentode}
+Yulia Rubanova, Ricky T.~Q. Chen, and David~K. Duvenaud.
+\newblock Latent ordinary differential equations for irregularly-sampled time series.
+\newblock In {\em Advances in Neural Information Processing Systems}, volume~32, 2019.
+
+\bibitem{sastry2025deeprrtime}
+Chandramouli~Shama Sastry, Mahdi Gilany, Kry Yik-Chau Lui, Martin Magill, and Alexander Pashevich.
+\newblock Deep{RRT}ime: Robust time-series forecasting with a regularized {INR} basis.
+\newblock {\em Transactions on Machine Learning Research}, 2025.
+
+\bibitem{shukla2021mtan}
+Satya~Narayan Shukla and Benjamin~M. Marlin.
+\newblock Multi-time attention networks for irregularly sampled time series.
+\newblock In {\em International Conference on Learning Representations}, 2021.
+
+\bibitem{sirens}
+Vincent Sitzmann, Julien Martel, Alexander Bergman, David Lindell, and Gordon Wetzstein.
+\newblock Implicit neural representations with periodic activation functions.
+\newblock {\em Advances in neural information processing systems}, 33:7462--7473, 2020.
+
+\bibitem{survey_imts}
+Rujiao Wang, Tianzi Zang, Weiwei Yuan, Wenwen Zheng, and Tianyaojia Chen.
+\newblock A survey on irregular time series analysis: Taxonomies, methods and future directions.
+\newblock {\em TechRxiv}, 2025(0909), 2025.
+
+\bibitem{deeptime}
+Gerald Woo, Chenghao Liu, Doyen Sahoo, Akshat Kumar, and Steven Hoi.
+\newblock Learning deep time-index models for time series forecasting.
+\newblock In Andreas Krause, Emma Brunskill, Kyunghyun Cho, Barbara Engelhardt, Sivan Sabato, and Jonathan Scarlett, editors, {\em Proceedings of the 40th International Conference on Machine Learning}, volume 202 of {\em Proceedings of Machine Learning Research}, pages 37217--37237. PMLR, 23--29 Jul 2023.
+
+\bibitem{yariv2020multiview}
+Lior Yariv, Yoni Kasten, Dror Moran, Meirav Galun, Matan Atzmon, Basri Ronen, and Yaron Lipman.
+\newblock Multiview neural surface reconstruction by disentangling geometry and appearance.
+\newblock {\em Advances in Neural Information Processing Systems}, 33, 2020.
+
+\bibitem{zhangirregular2024}
+Weijia Zhang, Chenlong Yin, Hao Liu, Xiaofang Zhou, and Hui Xiong.
+\newblock Irregular multivariate time series forecasting: A transformable patching graph neural networks approach.
+\newblock In {\em Forty-first International Conference on Machine Learning}, 2024.
+
+\end{thebibliography}

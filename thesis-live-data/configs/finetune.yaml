@@ -1,0 +1,17 @@
+defaults:
+  - data: toronto_training
+  - model: toto
+  - training: toto
+  - _self_
+
+paths:
+  root: ${hydra:runtime.cwd}
+  uni2ts: ${paths.root}/../uni2ts
+seed: 0
+threads: 4
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: ${paths.root}/outputs/finetune_${now:%Y%m%d_%H%M%S}

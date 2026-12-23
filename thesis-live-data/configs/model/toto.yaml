@@ -1,0 +1,11 @@
+name: toto
+label: Toto-2.0-4M
+repo: Datadog/Toto-2.0-4m
+revision: 8306a9801cf98c0f5ffe4b2dcc8f496e616d84d9
+cache_dir: ${paths.uni2ts}/.cache/bike_model_weights
+checkpoint: null
+offline: true
+device: cpu
+station_mode: joint
+batch_size: 16 # only used in independent mode; joint mode includes all stations
+decode_block_size: 0 # native default: predict this horizon in a single block

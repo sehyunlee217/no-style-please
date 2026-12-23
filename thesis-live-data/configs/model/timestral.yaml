@@ -1,0 +1,12 @@
+name: timestral
+label: Timestral-5M
+repo: mistralai/Timestral-5M
+revision: bdd20cfc15a3fea0e4cb5ccef37f8d3ca7aa335f
+cache_dir: ${paths.uni2ts}/.cache/bike_model_weights
+checkpoint: null
+offline: true
+device: cpu
+station_mode: joint
+batch_size: 16 # only used in independent mode; joint mode includes all stations
+symmetric_averaging: true # native inference default; recorded for reproducibility
+clip_nonnegative: true # native default for nonnegative history
