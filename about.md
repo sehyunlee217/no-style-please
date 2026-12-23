@@ -3,18 +3,14 @@ layout: page
 title: about me
 ---
 
----
-
 Hi, I’m Joe (승현).
 
-I’m an Industrial Engineering student at the University of Toronto. 
+I study industrial engineering at the University of Toronto. For my thesis, I’m exploring how to adapt  time series forecasting models.
 
-I’m currently researching time series forecasting models for my thesis.
+Previously, I spent a year doing computer vision research at Huawei Canada, where I co-authored a paper on [real-time gaze estimation](https://arxiv.org/abs/2603.26945). Before that, I worked on simulation environments for reinforcement learning at U of T’s [DORL Lab](https://dorl.mie.utoronto.ca/).
 
-Previously, I spent a year at Huawei Canada working on computer vision research and co-authoring a paper on [real-time gaze estimation](https://arxiv.org/abs/2603.26945). Before that, I worked on simulation environments for reinforcement learning at UofT’s [DORL Lab](https://dorl.mie.utoronto.ca/).
-
-I’m interested in a lot of things, but lately I’ve been drawn to things that make people’s lives a little easier. 
+My interests tend to wander a bit, but lately I keep coming back to building tools that help people work more efficiently.
 
 Outside of work, you’ll probably find me playing electric guitar, making (or drinking) a lot of coffee, or taking photos.
 
-You can reach me at sehyun [dot] lee (at) mail [dot] utoronto [dot].
+You can reach me at sehyun [dot] lee (at) mail [dot] utoronto [dot] ca.
