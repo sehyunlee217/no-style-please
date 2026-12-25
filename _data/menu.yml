@@ -4,6 +4,7 @@
 entries:
   - title: about me
     url: about
+
   - title: find me
     entries:
       - title: github
@@ -29,12 +30,21 @@ entries:
 
   - title: research
     entries:
+      - title: "SafeFront: A Benchmark for Constrained Multi-Objective Reinforcement Learning"
+        citation: |-
+          Ernesto Gomez-Aguilar, <strong>Seunghyun Lee</strong>, Joshua Crisologo, and Chi-Guhn Lee.<br>
+          Accepted at <em>AAAI 2027 MultiRobust Workshop</em>.
+
       - title: Real-time Appearance-based Gaze Estimation for Open Domains
         url: https://arxiv.org/abs/2603.26945
         citation: |-
+          Zhenhao Li, Zheng Liu<sup>*</sup>, <strong>Seunghyun Lee</strong><sup>*</sup>, Amin Fadaeinejad, and Yuanhao Yu.<br>
+          <small><sup>*</sup>Equal contribution.</small><br>
           <em>arXiv:2603.26945</em>, 2026.
+
       - title: "STHENIA: Systematic review of team interventions in hospital emergency departments and intensive care units with assessments of team performance or patient outcomes"
         url: https://rdcu.be/MkDpdLqxVw3a
         citation: |-
-          Conference abstract, <a href="https://doi.org/10.1007/s12630-026-03150-2"><em>Canadian Journal of Anesthesia</em></a>, 2026.
+          M. Naguib, M. Fan, S. Pinkevych, V. Dhivagaran, B. Arantes, <strong>Seunghyun Lee</strong>, <em>et al.</em><br>
+          Conference abstract, <a href="https://doi.org/10.1007/s12630-026-03150-2"><em>Canadian Journal of Anesthesia</em></a>, 2026.<br>
           <em>Critical Care Canada Forum 2025 Abstract Book</em>.
